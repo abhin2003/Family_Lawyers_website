@@ -87,7 +87,7 @@ export default async function ArticleDetail({ params }: { params: Promise<{ slug
         <div className="container mx-auto px-6 lg:px-12 max-w-3xl text-center">
           <h3 className="font-serif text-3xl font-semibold mb-4">Subscribe to Legal Insights</h3>
           <p className="text-background/70 font-light mb-8">Get the latest legal updates and expert analysis delivered directly to your inbox.</p>
-          <form className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto" onSubmit={(e) => e.preventDefault()}>
+          <form className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto" action="#">
             <input 
               type="email" 
               placeholder="Your email address" 
