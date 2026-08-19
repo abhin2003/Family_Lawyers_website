@@ -6,24 +6,29 @@ import Image from "next/image";
 
 const timelineEvents = [
   {
-    year: "1978",
-    title: "The Foundation",
-    description: "Founded by Adv. K. R. Menon in a small office in Ernakulam, focusing on civil litigation and property disputes with a commitment to ethical practice."
+    year: "1999",
+    title: "The Solitary Journey",
+    description: "What began as the solitary journey and struggle of a single lawyer, Adv. K Jaisankar @ Saji K Cheraman, gradually grew into a strong and enduring institution."
   },
   {
-    year: "1995",
-    title: "Second Generation",
-    description: "Adv. S. K. Menon joins the practice, expanding services into corporate law and family disputes, growing the firm into one of the most respected in Kerala."
+    year: "2004",
+    title: "Firm Established",
+    description: "Advocate Shisha K. M. joined the legal profession, adding strength and support to the vision, marking the establishment of the firm."
   },
   {
-    year: "2010",
-    title: "High Court Expansion",
-    description: "The firm moves to a larger premises near the Kerala High Court, representing clients in complex constitutional and maritime matters."
+    year: "2008",
+    title: "Family Lawyers Chamber",
+    description: "The Family Lawyers Chamber was established, marking a significant milestone in the firm's growth."
   },
   {
     year: "2024",
-    title: "Modern Legal Era",
-    description: "The third generation steps in. The firm modernizes its approach, introducing NRI legal services and alternative dispute resolution mechanisms."
+    title: "The Next Generation",
+    description: "After two decades of dedicated practice, the elder son, Advocate Gautham Cheraman, was enrolled as an advocate."
+  },
+  {
+    year: "2026",
+    title: "Continuing the Legacy",
+    description: "The younger son, Advocate Siddharth Cheraman, entered the legal profession. Today, the firm handles cases across Kerala, built on years of commitment and professional excellence."
   }
 ];
 
@@ -50,7 +55,7 @@ export default function AboutPage() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="text-lg md:text-xl text-background/80 font-light leading-relaxed"
           >
-            Three generations of unwavering commitment to justice, ethical representation, and exceptional client service in Kerala.
+            A family's unwavering commitment to justice, ethical representation, and exceptional client service in Kerala.
           </motion.p>
         </div>
       </section>
@@ -68,10 +73,10 @@ export default function AboutPage() {
               <h2 className="font-serif text-3xl md:text-4xl text-foreground font-semibold mb-6">A Family Legacy in Law</h2>
               <div className="space-y-6 text-foreground/80 font-light leading-relaxed">
                 <p>
-                  At Family Lawyers, law is not just a profession; it is a family tradition spanning over four decades. Our legacy was built on the fundamental belief that every client deserves dedicated, transparent, and highly personalized legal counsel.
+                  At Family Lawyers, law is not just a profession; it is a family tradition spanning nearly three decades. Our legacy was built on the fundamental belief that every client deserves dedicated, transparent, and highly personalized legal counsel.
                 </p>
                 <p>
-                  Unlike large corporate firms where clients often feel like just another case number, our family-run practice ensures that your legal matters are handled with the utmost personal attention and care by senior advocates who treat your problems as their own.
+                  What started as a one-person endeavor has evolved into a prominent law firm handling cases across the State of Kerala, built on years of commitment, perseverance, and professional excellence. Unlike large corporate firms where clients often feel like just another case number, our family-run practice ensures that your legal matters are handled with the utmost personal attention and care by advocates who treat your problems as their own.
                 </p>
               </div>
             </motion.div>

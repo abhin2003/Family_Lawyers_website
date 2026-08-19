@@ -62,9 +62,9 @@ export default async function AdvocateProfile({ params }: { params: Promise<{ sl
                       <GraduationCap className="text-accent" size={24} /> Education
                     </h3>
                     <ul className="space-y-2 list-none pl-0">
-                      <li>LL.M., Government Law College, Ernakulam</li>
-                      <li>LL.B., Kerala Law Academy</li>
-                      <li>B.A. Political Science</li>
+                      {advocate.education?.map((item, idx) => (
+                        <li key={idx}>{item}</li>
+                      ))}
                     </ul>
                   </div>
                   <div>
@@ -72,9 +72,9 @@ export default async function AdvocateProfile({ params }: { params: Promise<{ sl
                       <Landmark className="text-accent" size={24} /> Admissions
                     </h3>
                     <ul className="space-y-2 list-none pl-0">
-                      <li>Bar Council of Kerala</li>
-                      <li>High Court of Kerala</li>
-                      <li>Supreme Court of India (AOR)</li>
+                      {advocate.admissions?.map((item, idx) => (
+                        <li key={idx}>{item}</li>
+                      ))}
                     </ul>
                   </div>
                 </div>

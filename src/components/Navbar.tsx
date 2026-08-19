@@ -13,7 +13,6 @@ const NAV_LINKS = [
   { name: "Advocates", href: "/advocates" },
   { name: "Articles", href: "/articles" },
   { name: "FAQ", href: "/faq" },
-  { name: "Contact", href: "/contact" },
 ];
 
 export default function Navbar() {

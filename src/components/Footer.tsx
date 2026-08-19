@@ -53,19 +53,17 @@ export default function Footer() {
           <ul className="flex flex-col gap-4 text-sm font-light opacity-80">
             <li className="flex items-start gap-3">
               <MapPin size={18} className="mt-0.5 flex-shrink-0" strokeWidth={1.5} />
-              <span>Family Lawyers Chambers, MG Road<br />Ernakulam, Kerala 682016</span>
+              <a href="https://maps.google.com/?q=6GPQ+563,+Mavelikara,+Kerala+690101" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">
+                <span>Room No.9, First Floor, Kannayil Complex,<br />Court Jn. Mavelikara. 690101</span>
+              </a>
             </li>
             <li className="flex items-center gap-3">
               <Phone size={18} className="flex-shrink-0" strokeWidth={1.5} />
-              <span>+91 484 234 5678</span>
-            </li>
-            <li className="flex items-center gap-3">
-              <Mail size={18} className="flex-shrink-0" strokeWidth={1.5} />
-              <span>consult@familylawyers.com</span>
+              <span>+91 94474 48738, +91 94952 40803</span>
             </li>
             <li className="flex items-start gap-3">
               <Clock size={18} className="mt-0.5 flex-shrink-0" strokeWidth={1.5} />
-              <span>Mon - Sat: 9:00 AM - 6:30 PM<br />Sun: Closed</span>
+              <span>Weekdays: 10:00 AM - 4:00 PM<br />Weekends: 10:00 AM - 2:00 PM</span>
             </li>
           </ul>
         </div>

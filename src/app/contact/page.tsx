@@ -47,9 +47,9 @@ export default function ContactPage() {
                     <div>
                       <h4 className="font-serif text-lg font-medium mb-1">Address</h4>
                       <p className="text-foreground/70 font-light leading-relaxed">
-                        Family Lawyers Chambers, 4th Floor<br />
-                        MG Road, Near High Court<br />
-                        Ernakulam, Kerala 682016
+                        Room No.9, First Floor, Kannayil Complex,<br />
+                        Court Jn. Mavelikara.<br />
+                        Kerala 690101
                       </p>
                     </div>
                   </div>
@@ -61,24 +61,13 @@ export default function ContactPage() {
                     <div>
                       <h4 className="font-serif text-lg font-medium mb-1">Phone</h4>
                       <p className="text-foreground/70 font-light leading-relaxed">
-                        +91 484 234 5678<br />
-                        +91 98765 43210 (Emergencies)
+                        +91 94474 48738<br />
+                        +91 94952 40803
                       </p>
                     </div>
                   </div>
 
-                  <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 bg-foreground/5 rounded-full flex items-center justify-center flex-shrink-0">
-                      <Mail className="text-accent" size={24} strokeWidth={1.5} />
-                    </div>
-                    <div>
-                      <h4 className="font-serif text-lg font-medium mb-1">Email</h4>
-                      <p className="text-foreground/70 font-light leading-relaxed">
-                        consult@familylawyers.com<br />
-                        legal@familylawyers.com
-                      </p>
-                    </div>
-                  </div>
+
 
                   <div className="flex items-start gap-4">
                     <div className="w-12 h-12 bg-foreground/5 rounded-full flex items-center justify-center flex-shrink-0">
@@ -87,9 +76,9 @@ export default function ContactPage() {
                     <div>
                       <h4 className="font-serif text-lg font-medium mb-1">Office Hours</h4>
                       <p className="text-foreground/70 font-light leading-relaxed">
-                        Monday - Friday: 9:00 AM - 6:30 PM<br />
-                        Saturday: 10:00 AM - 2:00 PM<br />
-                        Sunday: Closed
+                        Weekdays: 10:00 AM - 4:00 PM<br />
+                        Weekends: 10:00 AM - 2:00 PM<br />
+                        Everyday Open
                       </p>
                     </div>
                   </div>
@@ -169,8 +158,10 @@ export default function ContactPage() {
       <section className="h-96 w-full bg-foreground/10 relative">
         <div className="absolute inset-0 flex items-center justify-center flex-col text-foreground/50">
           <MapPin size={48} className="mb-4 opacity-50" />
-          <p className="font-serif text-xl font-medium">Interactive Map Embed Area</p>
-          <p className="text-sm font-light mt-2">Family Lawyers Chambers, MG Road, Ernakulam</p>
+          <a href="https://maps.google.com/?q=6GPQ+563,+Mavelikara,+Kerala+690101" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors font-serif text-xl font-medium">
+            Open Google Maps
+          </a>
+          <p className="text-sm font-light mt-2">Room No.9, First Floor, Kannayil Complex, Mavelikara</p>
         </div>
       </section>
     </div>

@@ -49,7 +49,7 @@ export default function Home() {
               variants={fadeUp}
               className="font-serif text-4xl md:text-6xl lg:text-7xl text-background font-semibold leading-tight tracking-wide mb-6"
             >
-              Three Generations of <br className="hidden md:block" /> Trusted Legal Excellence.
+              Two Generations of <br className="hidden md:block" /> Trusted Legal Excellence.
             </motion.h1>
             <motion.p 
               variants={fadeUp}
@@ -80,8 +80,8 @@ export default function Home() {
         <div className="container mx-auto px-6 lg:px-12">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             {[
-              { value: "40+", label: "Years of Experience" },
-              { value: "3", label: "Generations" },
+              { value: "27+", label: "Years of Experience" },
+              { value: "2", label: "Generations" },
               { value: "15+", label: "Practice Areas" },
               { value: "All", label: "Courts Represented" },
             ].map((stat, index) => (
