@@ -23,12 +23,12 @@ const timelineEvents = [
   {
     year: "2024",
     title: "The Next Generation",
-    description: "After two decades of dedicated practice, the elder son, Advocate Gautham Cheraman, was enrolled as an advocate."
+    description: "After two decades of dedicated practice, the elder son, Advocate Gautam Cheraman, was enrolled as an advocate."
   },
   {
     year: "2026",
     title: "Continuing the Legacy",
-    description: "The younger son, Advocate Siddharth Cheraman, entered the legal profession. Today, the firm handles cases across Kerala, built on years of commitment and professional excellence."
+    description: "The younger son, Advocate Sidharth Cheraman, entered the legal profession. Today, the firm handles cases across Kerala, built on years of commitment and professional excellence."
   }
 ];
 

@@ -90,9 +90,14 @@ export default function ContactPage() {
                   <h4 className="font-serif text-xl font-medium mb-2">WhatsApp Support</h4>
                   <p className="text-background/70 text-sm font-light">Quick inquiries and document sharing.</p>
                 </div>
-                <button className="flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-sm font-medium tracking-wide hover:bg-[#1ebd5a] transition-colors">
+                <a 
+                  href="https://wa.me/919447448738" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-sm font-medium tracking-wide hover:bg-[#1ebd5a] transition-colors"
+                >
                   <MessageCircle size={20} /> Connect
-                </button>
+                </a>
               </div>
             </motion.div>
 
