@@ -63,7 +63,7 @@ export default function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <Clock size={18} className="mt-0.5 flex-shrink-0" strokeWidth={1.5} />
-              <span>Weekdays: 10:00 AM - 4:00 PM<br />Weekends: 10:00 AM - 2:00 PM</span>
+              <span>Weekdays: 9:00 AM - 8:00 PM<br />Weekends: 10:00 AM - 6:00 PM</span>
             </li>
           </ul>
         </div>

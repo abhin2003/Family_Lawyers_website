@@ -76,9 +76,8 @@ export default function ContactPage() {
                     <div>
                       <h4 className="font-serif text-lg font-medium mb-1">Office Hours</h4>
                       <p className="text-foreground/70 font-light leading-relaxed">
-                        Weekdays: 10:00 AM - 4:00 PM<br />
-                        Weekends: 10:00 AM - 2:00 PM<br />
-                        Everyday Open
+                        Weekdays: 9:00 AM - 8:00 PM<br />
+                        Weekends: 10:00 AM - 6:00 PM
                       </p>
                     </div>
                   </div>
